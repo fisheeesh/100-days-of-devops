@@ -21,7 +21,7 @@ Reference: [Nautilus infrastructure details](https://kodekloudhub.github.io/kode
 
 ## Progress
 
-`████████████████████████████████████░░░░`  **89 / 100**
+`████████████████████████████████████░░░░`  **90 / 100**
 
 | Day | Topic | Notes |
 |:---:|:--|:--|
@@ -114,6 +114,7 @@ Reference: [Nautilus infrastructure details](https://kodekloudhub.github.io/kode
 | 87 | Install a package with the yum module | [notes](./06-ansible/day-87-ansible-install-package.md) |
 | 88 | httpd plus a managed block in index.html | [notes](./06-ansible/day-88-ansible-blockinfile-module.md) |
 | 89 | Install and enable a service | [notes](./06-ansible/day-89-ansible-manage-services.md) |
+| 90 | Per-host ACLs from a vars dict | [notes](./06-ansible/day-90-managing-acls-using-ansible.md) |
 
 ## Roadmap
 
@@ -229,7 +230,7 @@ Reference: [Nautilus infrastructure details](https://kodekloudhub.github.io/kode
 </details>
 
 <details>
-<summary><b>Ansible</b> &nbsp; days 82 to 93 &nbsp; (8/12)</summary>
+<summary><b>Ansible</b> &nbsp; days 82 to 93 &nbsp; (9/12)</summary>
 
 - [x] **Day 82** [Create Ansible Inventory for App Server Testing](./06-ansible/day-82-create-ansible-inventory.md) `2026-11-23`
 - [x] **Day 83** [Troubleshoot and Create Ansible Playbook](./06-ansible/day-83-troubleshoot-and-create-ansible-playbook.md) `2026-11-24`
@@ -239,7 +240,7 @@ Reference: [Nautilus infrastructure details](https://kodekloudhub.github.io/kode
 - [x] **Day 87** [Ansible Install Package](./06-ansible/day-87-ansible-install-package.md) `2026-11-28`
 - [x] **Day 88** [Ansible Blockinfile Module](./06-ansible/day-88-ansible-blockinfile-module.md) `2026-11-29`
 - [x] **Day 89** [Ansible Manage Services](./06-ansible/day-89-ansible-manage-services.md) `2026-11-30`
-- [ ] **Day 90** Managing ACLs Using Ansible
+- [x] **Day 90** [Managing ACLs Using Ansible](./06-ansible/day-90-managing-acls-using-ansible.md) `2026-12-01`
 - [ ] **Day 91** Ansible Lineinfile Module
 - [ ] **Day 92** Managing Jinja2 Templates Using Ansible
 - [ ] **Day 93** Using Ansible Conditionals
