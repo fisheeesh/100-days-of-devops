@@ -16,8 +16,14 @@ So I'm climbing. 100 days, one task at a time. **Stand up! 🙌**
 
 Task, commands, and why each command is there. One file per day, grouped by topic.
 
+This is the record of my own 100 day run, and it is here for anyone who gets stuck on a lab and
+does not want to sit through a long video to find the one command they needed. Mine is not the
+only answer and sometimes not the best one, so use your own judgement: take what helps and skip
+what does not. KodeKloud changes these labs over time, so your task text may not match mine. Read
+the `Why` before copying anything, and if it saved you some time, a star would mean a lot. ⭐
+
 Challenge: [KodeKloud Engineer](https://engineer.kodekloud.com/practice)
-Reference: [Nautilus infrastructure details](https://kodekloudhub.github.io/kodekloud-engineer/docs/projects/nautilus#infrastructure-details)
+Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOps](https://www.youtube.com/watch?v=J_80taFBTs0&list=PLxTojPvLKeYdxwCGa63wT6gGY7L6bpHrx) for helping me through the 100 runs
 
 ## Progress
 
