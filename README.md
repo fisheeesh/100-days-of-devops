@@ -27,7 +27,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 
 ## Progress
 
-`████████████████████████████████████░░░░`  **91 / 100**
+`█████████████████████████████████████░░░`  **92 / 100**
 
 | Day | Topic | Notes |
 |:---:|:--|:--|
@@ -122,6 +122,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 | 89 | Install and enable a service | [notes](./06-ansible/day-89-ansible-manage-services.md) |
 | 90 | Per-host ACLs from a vars dict | [notes](./06-ansible/day-90-managing-acls-using-ansible.md) |
 | 91 | Prepend a line with lineinfile | [notes](./06-ansible/day-91-ansible-lineinfile-module.md) |
+| 92 | Jinja2 template inside an httpd role | [notes](./06-ansible/day-92-managing-jinja2-templates.md) |
 
 ## Roadmap
 
@@ -237,7 +238,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 </details>
 
 <details>
-<summary><b>Ansible</b> &nbsp; days 82 to 93 &nbsp; (10/12)</summary>
+<summary><b>Ansible</b> &nbsp; days 82 to 93 &nbsp; (11/12)</summary>
 
 - [x] **Day 82** [Create Ansible Inventory for App Server Testing](./06-ansible/day-82-create-ansible-inventory.md) `2026-11-23`
 - [x] **Day 83** [Troubleshoot and Create Ansible Playbook](./06-ansible/day-83-troubleshoot-and-create-ansible-playbook.md) `2026-11-24`
@@ -249,7 +250,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 - [x] **Day 89** [Ansible Manage Services](./06-ansible/day-89-ansible-manage-services.md) `2026-11-30`
 - [x] **Day 90** [Managing ACLs Using Ansible](./06-ansible/day-90-managing-acls-using-ansible.md) `2026-12-01`
 - [x] **Day 91** [Ansible Lineinfile Module](./06-ansible/day-91-ansible-lineinfile-module.md) `2026-12-02`
-- [ ] **Day 92** Managing Jinja2 Templates Using Ansible
+- [x] **Day 92** [Managing Jinja2 Templates Using Ansible](./06-ansible/day-92-managing-jinja2-templates.md) `2026-12-04`
 - [ ] **Day 93** Using Ansible Conditionals
 
 </details>
