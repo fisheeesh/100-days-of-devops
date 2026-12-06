@@ -27,7 +27,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 
 ## Progress
 
-`██████████████████████████████████████░░`  **94 / 100**
+`██████████████████████████████████████░░`  **95 / 100**
 
 | Day | Topic | Notes |
 |:---:|:--|:--|
@@ -125,6 +125,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 | 92 | Jinja2 template inside an httpd role | [notes](./06-ansible/day-92-managing-jinja2-templates.md) |
 | 93 | Per-host copies driven by when conditionals | [notes](./06-ansible/day-93-using-ansible-conditionals.md) |
 | 94 | Create a VPC with the aws_vpc resource | [notes](./07-terraform/day-94-create-vpc-using-terraform.md) |
+| 95 | Security group rules and the default VPC data source | [notes](./07-terraform/day-95-create-security-group-using-terraform.md) |
 
 ## Roadmap
 
@@ -258,10 +259,10 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 </details>
 
 <details>
-<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (1/7)</summary>
+<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (2/7)</summary>
 
 - [x] **Day 94** [Create VPC Using Terraform](./07-terraform/day-94-create-vpc-using-terraform.md) `2026-12-05`
-- [ ] **Day 95** Create Security Group Using Terraform
+- [x] **Day 95** [Create Security Group Using Terraform](./07-terraform/day-95-create-security-group-using-terraform.md) `2026-12-06`
 - [ ] **Day 96** Create EC2 Instance Using Terraform
 - [ ] **Day 97** Create IAM Policy Using Terraform
 - [ ] **Day 98** Launch EC2 in Private VPC Subnet Using Terraform
