@@ -27,7 +27,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 
 ## Progress
 
-`██████████████████████████████████████░░`  **95 / 100**
+`██████████████████████████████████████░░`  **96 / 100**
 
 | Day | Topic | Notes |
 |:---:|:--|:--|
@@ -126,6 +126,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 | 93 | Per-host copies driven by when conditionals | [notes](./06-ansible/day-93-using-ansible-conditionals.md) |
 | 94 | Create a VPC with the aws_vpc resource | [notes](./07-terraform/day-94-create-vpc-using-terraform.md) |
 | 95 | Security group rules and the default VPC data source | [notes](./07-terraform/day-95-create-security-group-using-terraform.md) |
+| 96 | Launch an EC2 instance with a new key pair | [notes](./07-terraform/day-96-create-ec2-instance-using-terraform.md) |
 
 ## Roadmap
 
@@ -259,11 +260,11 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 </details>
 
 <details>
-<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (2/7)</summary>
+<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (3/7)</summary>
 
 - [x] **Day 94** [Create VPC Using Terraform](./07-terraform/day-94-create-vpc-using-terraform.md) `2026-12-05`
 - [x] **Day 95** [Create Security Group Using Terraform](./07-terraform/day-95-create-security-group-using-terraform.md) `2026-12-06`
-- [ ] **Day 96** Create EC2 Instance Using Terraform
+- [x] **Day 96** [Create EC2 Instance Using Terraform](./07-terraform/day-96-create-ec2-instance-using-terraform.md) `2026-12-07`
 - [ ] **Day 97** Create IAM Policy Using Terraform
 - [ ] **Day 98** Launch EC2 in Private VPC Subnet Using Terraform
 - [ ] **Day 99** Attach IAM Policy for DynamoDB Access Using Terraform

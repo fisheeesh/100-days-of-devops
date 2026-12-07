@@ -22,6 +22,8 @@ a different `.tf` file) to accomplish this task.
 
 ## Solution
 
+Registry docs: [`aws_vpc`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc)
+
 ```bash
 cd /home/bob/terraform
 vi main.tf

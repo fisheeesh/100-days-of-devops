@@ -29,6 +29,8 @@ working directory is `/home/bob/terraform`. Create the `main.tf` file (do not cr
 
 ## Solution
 
+Registry docs: [`aws_security_group`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group), [`aws_vpc` data source](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/vpc)
+
 ```bash
 cd /home/bob/terraform
 vi main.tf
