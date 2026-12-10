@@ -27,7 +27,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 
 ## Progress
 
-`███████████████████████████████████████░`  **98 / 100**
+`████████████████████████████████████████`  **99 / 100**
 
 | Day | Topic | Notes |
 |:---:|:--|:--|
@@ -129,6 +129,7 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 | 96 | Launch an EC2 instance with a new key pair | [notes](./07-terraform/day-96-create-ec2-instance-using-terraform.md) |
 | 97 | An IAM policy document built with jsonencode | [notes](./07-terraform/day-97-create-iam-policy-using-terraform.md) |
 | 98 | A private VPC, subnet and EC2 split across variables and outputs | [notes](./07-terraform/day-98-launch-ec2-in-private-vpc-subnet-using-terraform.md) |
+| 99 | A DynamoDB table with a scoped read-only IAM role | [notes](./07-terraform/day-99-attach-iam-policy-for-dynamodb-access-using-terraform.md) |
 
 ## Roadmap
 
@@ -262,14 +263,14 @@ Shout out: [CloudRider](https://www.youtube.com/@devTorque)'s [100 Days of DevOp
 </details>
 
 <details>
-<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (5/7)</summary>
+<summary><b>Terraform / AWS</b> &nbsp; days 94 to 100 &nbsp; (6/7)</summary>
 
 - [x] **Day 94** [Create VPC Using Terraform](./07-terraform/day-94-create-vpc-using-terraform.md) `2026-12-05`
 - [x] **Day 95** [Create Security Group Using Terraform](./07-terraform/day-95-create-security-group-using-terraform.md) `2026-12-06`
 - [x] **Day 96** [Create EC2 Instance Using Terraform](./07-terraform/day-96-create-ec2-instance-using-terraform.md) `2026-12-07`
 - [x] **Day 97** [Create IAM Policy Using Terraform](./07-terraform/day-97-create-iam-policy-using-terraform.md) `2026-12-08`
 - [x] **Day 98** [Launch EC2 in Private VPC Subnet Using Terraform](./07-terraform/day-98-launch-ec2-in-private-vpc-subnet-using-terraform.md) `2026-12-09`
-- [ ] **Day 99** Attach IAM Policy for DynamoDB Access Using Terraform
+- [x] **Day 99** [Attach IAM Policy for DynamoDB Access Using Terraform](./07-terraform/day-99-attach-iam-policy-for-dynamodb-access-using-terraform.md) `2026-12-10`
 - [ ] **Day 100** Create and Configure Alarm Using CloudWatch Using Terraform
 
 </details>
